@@ -1,7 +1,7 @@
 Install Git on your system
 
 Windows:
-- visit (git for windows)[https://git-scm.com/downloads/win]
+- visit [git for windows](https://git-scm.com/downloads/win)
 
 Linux:
 - For Debain/Ubuntu
